@@ -4,8 +4,8 @@
 
 ## Índice de contenido
 
-1. Introducción	3
-1. Instalación de Agente de CloudWatch y crear el archivo de configuracióN
+1. Introducción
+1. Instalación de Agente de CloudWatch y crear el archivo de configuración
 1.1	Instalación del agente en el Servidor Web
 1.2	Creación del archivo de configuración
 1.3	Configurar el archivo httpd.conf para que los log se registren en formato JSON
