@@ -1,5 +1,3 @@
-Conociendo los objetivos de la solución tenemos que  las fases del proyecto se pueden dividir en los siguientes Sub-Objetivos:
-
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -683,6 +681,24 @@ href="file:///C:\Users\Usuario\AppData\Local\Temp\msohtmlclip1\01\clip_colorsche
 	mso-font-kerning:1.0pt;
 	mso-fareast-language:ZH-CN;
 	mso-bidi-language:HI;}
+p.Textbody, li.Textbody, div.Textbody
+	{mso-style-name:"Text body";
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:7.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	mso-pagination:widow-orphan;
+	mso-hyphenate:none;
+	font-size:12.0pt;
+	font-family:"Liberation Serif","serif";
+	mso-fareast-font-family:"Noto Serif CJK SC";
+	mso-bidi-font-family:"Lohit Devanagari";
+	mso-font-kerning:1.0pt;
+	mso-fareast-language:ZH-CN;
+	mso-bidi-language:HI;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
@@ -738,10 +754,22 @@ div.WordSection1
 <body lang=ES style='tab-interval:35.4pt'>
 <!--StartFragment-->
 
+<p class=Textbody>Conociendo los objetivos de la solución tenemos que<span
+style='mso-spacerun:yes'>  </span>las fases del proyecto se pueden dividir en
+los siguientes Sub-Objetivos:<o:p></o:p></p>
+
+<p class=Textbody><o:p>&nbsp;</o:p></p>
+
 
 Fases del Proyecto | Detalles
 -- | --
-
+1 | Creación de un diagrama de arquitectura y coste   estimado para la solución
+2 | Usar AWS Cloud9 para acceder al server web.   Observar los registros de acceso que se generan cuando se navega en la web.
+3 | Instalar   y configurar el agente de Amazon CloudWatch y el archivo de configuracion   (httpd.conf) del servidor web de apache de manera que los logs de acceso y   error puedan ser recogidos y enviados a CloudWatch.
+4 | Confirmar   que el servidor web genera logs que el agente de CloudWatch puede recoger y   enviar a CloudWatch.
+5 | Usar   log simulados para verificar que CloudWatch recibe los logs correctamente.
+6 | Usar   CloudWatch Logs Insights para hacer consultas al grupo de logs de acceso y   generar visualizaciones.
+7 | Ajustar   el proceso de analisis de datos para ofrecer nueva información con los datos   de geolocalizacion de los visitantes. Crear un panel de visualizacion para   que el dueño del Cafe pueda tomar decisiones en funcion de la información   recogida
 
 
 
