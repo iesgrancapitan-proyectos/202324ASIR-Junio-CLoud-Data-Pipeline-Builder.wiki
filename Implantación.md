@@ -2,3 +2,4 @@ En este paso vamos a proceder a la instalación e implementación de la solució
 	
 La implementación llevada a cabo, con sus pasos explicados más a profundidad son documentados en el manual de implementación que presento a continuación:
 
+[Manual de Despliegue](Manual_Despliegue)
