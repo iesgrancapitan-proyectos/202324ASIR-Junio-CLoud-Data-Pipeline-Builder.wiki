@@ -44,7 +44,29 @@ También puede crear alarmas que observen métricas y envíen notificaciones o r
 5.	**S3**: Es un servicio de almacenamiento de objetos que ofrece escalabilidad, disponibilidad de datos, seguridad y rendimiento.
 En este caso se utilizará para poder almacenar los registros previamente enviados al servicio de cloudwatch, de esta manera podemos conseguir elasticidad para expandir el proyecto con otros tipo de servicios, como por ejemplo S3 Select.
 
+## -	PERSONAL
 
+En el apartado se detalla el equipo humano necesario para llevar a cabo el proyecto, incluyendo los roles, responsabilidades.
+
+Que en este caso consta de un equipo bastante reducido debido a la automatización del proyecto, y a las limitaciones, sin embargo esto puede variar dependiendo de las circunstancias y las dimensiones de la empresa.
+
+-   Roles y Responsabilidades
+
+	1. Administrador e Integración de Servicios
+•	Responsabilidades:
+o	Planificación e implantación de Servicios.
+o	Coordinación del equipo.
+o	Gestión de riesgos y resolución de problemas.
+Sera quien se encargue principalmente del seguimiento del proyecto y la integración de los servicios y aplicaciones necesarias, tendrá acceso de administrador y recursos requeridos para la correcta implementación del proyecto, además también ayuda a solventar los posibles problemas que puedan surgir. 
+
+   2. Monitoreo de Datos y Errores
+•	Responsabilidades:
+o	Monitorización de Funcionamiento
+o	Identificación de Errores
+o	Solución de Errores, y mantenimiento de Integridad y Mantenimiento de Datos
+Sera el grupo de personas que se encargue de monitorizar que el flujo de datos está funcionando correctamente y transmitiendo datos de manera adecuada, además de verificar que se realizan copias de seguridad de la información.
+Identificaran los Errores o posibles errores que puedan surgir con los servicios de datos, ayudando a resolverlos lo antes posible.
+El tamaño del grupo es variable dependiendo del tamaño y las sedes de la empresa.
 
 
 
