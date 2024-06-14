@@ -1,6 +1,6 @@
 ## - 	ESTADO ACTUAL
 
-En la situación desde la que partimos tenemos que contamos con una pagina web implementada por la propia empresa de AnyCompany Café, así como un nodo EC3, el cual en este caso supuesto se usará como host de la misma página web, además que podrá acceder a los servicios de AWS Systems Manager, Amazon S3, and CloudWatch para enviar los datos.
+En la situación desde la que partimos tenemos que contamos con una pagina web implementada por la propia empresa de AnyCompany Café, así como un nodo EC3, el cual en este caso supuesto se usará como host de la misma página web, además que podrá acceder a los servicios de **AWS Systems Manager, Amazon S3, y CloudWatch** para enviar los datos.
 
 
 En el equipo utilizado se utilizará Apache2 y el servicio de Cloud9 para la manipulación de archivos.
