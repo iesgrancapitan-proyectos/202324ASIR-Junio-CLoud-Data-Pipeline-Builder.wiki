@@ -19,7 +19,6 @@ De esta manera el proyecto se encuentra desarrollado  en su gran parte en la nub
 Las herramientas software utilizadas para este proyecto se enumeran como las siguientes:
 
 1.	**EC2**: El servicio de Amazon Elastic Compute Cloud o por sus siglas Amazon EC2, se trata de un servicio que permite a los usuarios crear instancias virtuales, las cuales se pueden utilizar como si se tratara de un equipo informático común utilizando los servidores de amazon.
-
 En estas instancias serán donde se encuentra alojado tanto el servidor web, como la base de datos de la propia página web de la franquicia de cafeterías.
 En este caso se puede ver como la instancia cuenta con IP publica para el acceso y se encuentra securizada limitando el tipo de protocolos y direcciones IP a los que responde.
 
@@ -30,15 +29,12 @@ En este caso se puede ver como la instancia cuenta con IP publica para el acceso
 
 
 2.	**Cloud9**: Es un entorno de desarrollo integrado (IDE) basado en la nube que permite a los desarrolladores escribir, ejecutar y depurar código utilizando solo un navegador web. Ofrece un editor de código completo, un terminal y un depurador potente.
-
 En este caso se utilizara para mayor comodidad a la hora de la configuración e integración de aplicaciones en la instancia EC2.
 
 3.	**VPC**: Es un servicio de amazon de computación en la nube que brinda a los usuarios una nube privada virtual, en este caso se utilizara para asignar una red a las instancias EC2, además también se creara una puerta de enlace a internet para dar acceso a la máquina hacia el exterior.
 
 4.	**CloudWatch**: Es el principal servicio que usaremos para poder monitorear los registros e información generada con las visitas de los clientes al sitio web.
-
 Se trata de un servicio el cual permite monitorear y recopilar métricas, que se tratan de variables que se usan para medir recursos y aplicaciones. Además permite crear paneles personalizados para mostrar métricas  específicas de manera clara y sencilla sobre sus aplicaciones.
-
 También puede crear alarmas que observen métricas y envíen notificaciones o realicen cambios automáticamente en los recursos que está monitoreando cuando se supera un umbral. Por ejemplo, puede monitorear el uso de la CPU y las lecturas y escrituras en disco de sus instancias Amazon EC2 y luego usar esos datos para determinar si debe lanzar instancias adicionales para manejar una mayor carga.
 
 ![image](https://github.com/iesgrancapitan-proyectos/202324ASIR-Junio-CLoud-Data-Pipeline-Builder/assets/122309128/a46c12ed-cdb2-4704-bf08-71831b17d272)
@@ -46,7 +42,6 @@ También puede crear alarmas que observen métricas y envíen notificaciones o r
 ![image](https://github.com/iesgrancapitan-proyectos/202324ASIR-Junio-CLoud-Data-Pipeline-Builder/assets/122309128/71649b7d-70f3-40e5-96ba-2a0a03c90e57)
 
 5.	**S3**: Es un servicio de almacenamiento de objetos que ofrece escalabilidad, disponibilidad de datos, seguridad y rendimiento.
-
 En este caso se utilizará para poder almacenar los registros previamente enviados al servicio de cloudwatch, de esta manera podemos conseguir elasticidad para expandir el proyecto con otros tipo de servicios, como por ejemplo S3 Select.
 
 
