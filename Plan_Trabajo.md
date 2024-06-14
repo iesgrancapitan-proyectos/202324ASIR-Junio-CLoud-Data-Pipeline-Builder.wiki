@@ -1,4 +1,4 @@
-
+Conociendo los objetivos de la solución tenemos que  las fases del proyecto se pueden dividir en los siguientes Sub-Objetivos:
 
 
 Fases del Proyecto | Detalles
