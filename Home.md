@@ -6,8 +6,3 @@ En esta Wiki encontrarás toda la información relacionada con el Proyecto Integ
 
 - [Documentación del Proyecto](#documentación-del-proyecto)
 - [Manual de Despliegue/Instalación](#manual-de-despliegueinstalación)
-
-## Colaboradores
-
-- [@username1](https://github.com/username1)
-- [@username2](https://github.com/username2)
