@@ -5,4 +5,4 @@ En esta Wiki encontrarás toda la información relacionada con el Proyecto Integ
 ## Secciones de la Wiki
 
 - [Documentación del Proyecto](Documentación)
-- [Manual de Despliegue/Instalación](#manual-de-despliegueinstalación)
+- [Manual de Despliegue/Instalación](Manual_Despliegue)
