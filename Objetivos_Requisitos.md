@@ -11,3 +11,16 @@ Los datos de registro del flujo de clics del sitio web de la cafetería incluyen
 
 Además se creará un panel de análisis de manera que el dueño de las cafeterías pueda observar rápidamente el comportamiento de los clientes.
 De esta manera se busca utilizar la información obtenida  sobre el comportamiento de los usuarios en la pagina web para centrar los esfuerzos publicitarios eficientemente, e incluso decidir donde abrir nuevos locales.
+
+
+# - 	REQUISITOS DE LA SOLUCIÓN
+
+Conociendo el objetivo, los requisitos necesarios para la solución son los siguientes:
+
+-	Diseñar y optimizar los costos de la solución antes de la implantación de la misma
+-	Asegurarnos que la solución sea funcional y rentable
+-	Transformar los datos recogidos para su posterior analisis
+-	Registrar los datos del Access_log del servidor web de la cafetería
+-	Usar datos de registro simulados
+-	Analizar y visualizar los datos
+-	Generar conocimiento e información a partir de los datos recogidos
