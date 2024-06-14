@@ -20,3 +20,18 @@ Ahora podremos verificar que los registros se visualizan en el servicio de Cloud
 
 ![image](https://github.com/iesgrancapitan-proyectos/202324ASIR-Junio-CLoud-Data-Pipeline-Builder/assets/122309128/b71dbad0-efce-426c-8818-2bb66293a192)
 
+## -  Uso de logs de ejemplo generados manualmente
+
+Adicionalmente, para comprobar que el servicio funciona en casos mayores con cantidades grandes de registros, como es el que se nos presenta entre manos, podemos agregar manualmente un archivo de registros, suplantando el existente en las rutas de los logs de apache2.
+
+Para hacer eso primeramente debemos detener el servicio del agente de CloudWatch antes de actualizar el archivo.
+
+![image](https://github.com/iesgrancapitan-proyectos/202324ASIR-Junio-CLoud-Data-Pipeline-Builder/assets/122309128/78ab43ee-34b8-4025-b730-ddbe3df16fe9)
+
+![image](https://github.com/iesgrancapitan-proyectos/202324ASIR-Junio-CLoud-Data-Pipeline-Builder/assets/122309128/3df3c97c-e1e9-4901-95f8-eb21de6eb8c1)
+
+Como podemos comprobar los registros se mostraran en los grupos de registros del servicio de cloudwatch
+
+![image](https://github.com/iesgrancapitan-proyectos/202324ASIR-Junio-CLoud-Data-Pipeline-Builder/assets/122309128/8d65d644-e4c4-4f47-a678-8417bf7e9279)
+
+
