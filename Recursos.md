@@ -83,5 +83,19 @@ Como ayuda adicional, un grupo de personas que se encargara de analizar la tende
 
 **Cabe destacar que la última palabra en este aspecto siempre la tendrá el cliente**, pues este grupo solo se encargara de aconsejar y asesorar de la mejor manera posible.
 
+## -	PRESUPUESTO
+
+El presupuesto necesario cumpliendo todos los requerimientos de servicios ascendería a 10.319 $ al més lo que haría unos 123.837 $ al año.
+
+![image](https://github.com/iesgrancapitan-proyectos/202324ASIR-Junio-CLoud-Data-Pipeline-Builder/assets/122309128/4876dc16-c576-48af-ac73-ace845328b1c)
+
+El precio asciende de tal manera debido a las dimensiones de la empresa, se ha tenido en cuenta que se trata de una supuesta empresa a escala internacional, que cuenta con múltiples cafeterías múltiples ciudades a lo largo de todo el globo, esto hace que la necesidad por capacidad de almacenamiento de registros de clientes potenciales ascienda exponencialmente.
+
+Como resultado, la capacidad media inicial de almacenamiento de datos tanto en Cloudwatch como S3 por la que se ha optado para realizar el aproximado, es de unos 25 TB de almacenamiento los cuales se refrescaran cada unos meses.
+
+Sin embargo esta capacidad puede variar dependiendo del tamaño real de la empresa y la carga de datos.
+
+![image](https://github.com/iesgrancapitan-proyectos/202324ASIR-Junio-CLoud-Data-Pipeline-Builder/assets/122309128/fc32fda0-b908-4871-afe8-58b06337eba9)
+
 
 
