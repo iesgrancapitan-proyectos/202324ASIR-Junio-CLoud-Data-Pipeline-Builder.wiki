@@ -6,10 +6,10 @@
 
 1. [Introducción](Introduccion_manual)
 2. [Instalación de Agente de CloudWatch y crear el archivo de configuración](Instalación_de_Agente_de_CloudWatch_y_crear_el_archivo_de_configuración)
-2.1	Instalación del agente en el Servidor Web
-2.2	Creación del archivo de configuración
-2.3	Configurar el archivo httpd.conf para que los log se registren en formato JSON
-2.4 	Usar el archivo de configuración actualizado con el CloudWatch Agent
+1. 	Instalación del agente en el Servidor Web
+2. 	Creación del archivo de configuración
+3. 	Configurar el archivo httpd.conf para que los log se registren en formato JSON
+4. 	Usar el archivo de configuración actualizado con el CloudWatch Agent
 3. Comprobación del funcionamiento del agente de CloudWatch
 3.1 	Uso de logs de ejemplo generados manualmente
 4. Usar la función de CloudWatch Log Insight para el Análisis
