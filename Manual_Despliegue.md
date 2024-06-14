@@ -10,7 +10,7 @@
    2. Creación del archivo de configuración
    3. Configurar el archivo httpd.conf para que los logs se registren en formato JSON
    4. Usar el archivo de configuración actualizado con el CloudWatch Agent
-3. Comprobación del funcionamiento del agente de CloudWatch(Comprobación-del-funcionamiento-del-agente-de-cloudwatch)
+3. [Comprobación del funcionamiento del agente de CloudWatch](Comprobación-del-funcionamiento-del-agente-de-cloudwatch)
    1. Uso de logs de ejemplo generados manualmente
 4. [Usar la función de CloudWatch Log Insight para el Análisis](Usar-la-función-de-cloudwatch-log-insight-para-el-análisis)
    1. Determinar el número de visitantes con Log Insight
