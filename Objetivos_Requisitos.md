@@ -1,4 +1,4 @@
-# - 	OBJETIVO DEL PROYECTO
+## - 	OBJETIVO DEL PROYECTO
 
 La situación planteada sería la siguiente:
 La empresa AnyCompany Café  vende postres y artículos de café a través de su página web. Esta posee múltiples cafeterías en varias ciudades alrededor del mundo.
@@ -13,7 +13,7 @@ Además se creará un panel de análisis de manera que el dueño de las cafeter�
 De esta manera se busca utilizar la información obtenida  sobre el comportamiento de los usuarios en la pagina web para centrar los esfuerzos publicitarios eficientemente, e incluso decidir donde abrir nuevos locales.
 
 
-# - 	REQUISITOS DE LA SOLUCIÓN
+## - 	REQUISITOS DE LA SOLUCIÓN
 
 Conociendo el objetivo, los requisitos necesarios para la solución son los siguientes:
 
