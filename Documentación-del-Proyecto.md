@@ -2,7 +2,7 @@
 ## Proyecto: Cloud Data Pipeline Builder
 ### Curso 2023/2024
 
-### Juan Martín López Hernandez - 2º ASIR
+### Juan Martín López Hernández - 2º ASIR
 
 
 ---
