@@ -1,9 +1,9 @@
 # Módulo de Proyecto Integrado
-## Proyecto: Cloud Security Builder
+## Proyecto: Cloud Data Pipeline Builder
 ### Curso 2023/2024
 
-### Ángel Ordoñez - 2º ASIR
-### Antonio Valverde - 2º ASIR
+### Juan Martín López Hernandez - 2º ASIR
+
 
 ---
 
