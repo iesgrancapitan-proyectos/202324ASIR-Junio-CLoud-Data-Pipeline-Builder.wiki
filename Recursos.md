@@ -53,5 +53,8 @@ Que en este caso consta de un equipo bastante reducido debido a la automatizaci�
 **Roles y Responsabilidades**
 
 1. Administrador e Integraci처n de Servicios
-
+**Responsabilidades**
+* 	Planificaci처n e implantaci처n de Servicios.
+* 	Coordinaci처n del equipo.
+* 	Gesti처n de riesgos y resoluci처n de problemas.
 
