@@ -4,9 +4,9 @@
 
 ## Índice de contenido
 
-1. 1. [Introducción](Introduccion_manual)
+1.  [Introducción](Introduccion_manual)
 
-1. 2. [Instalación de Agente de CloudWatch y crear el archivo de configuración](Instalación_de_Agente_de_CloudWatch_y_crear_el_archivo_de_configuración)
+1.  [Instalación de Agente de CloudWatch y crear el archivo de configuración](Instalación_de_Agente_de_CloudWatch_y_crear_el_archivo_de_configuración)
 
 1. ii. 	Instalación del agente en el Servidor Web
 1. 2. 	Creación del archivo de configuración
