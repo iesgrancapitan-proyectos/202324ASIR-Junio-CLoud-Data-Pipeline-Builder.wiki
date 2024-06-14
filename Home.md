@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki del Proyecto Integrado: Nombre del Proyecto
+# Bienvenido a la Wiki del Proyecto Integrado: Cloud Data Pipeline Builder
 
 En esta Wiki encontrarás toda la información relacionada con el Proyecto Integrado, incluyendo la documentación oficial del proyecto y todos los manuales asociados.
 
