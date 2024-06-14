@@ -50,7 +50,6 @@ En el apartado se detalla el equipo humano necesario para llevar a cabo el proye
 
 Que en este caso consta de un equipo bastante reducido debido a la automatización del proyecto, y a las limitaciones, sin embargo esto puede variar dependiendo de las circunstancias y las dimensiones de la empresa.
 
--   Roles y Responsabilidades
 
 	1. Administrador e Integración de Servicios
         Responsabilidades:
@@ -60,7 +59,7 @@ Que en este caso consta de un equipo bastante reducido debido a la automatizaci�
 Sera quien se encargue principalmente del seguimiento del proyecto y la integración de los servicios y aplicaciones necesarias, tendrá acceso de administrador y recursos requeridos para la correcta implementación del proyecto, además también ayuda a solventar los posibles problemas que puedan surgir. 
 
    2. Monitoreo de Datos y Errores
-•	Responsabilidades:
+	Responsabilidades:
 o	Monitorización de Funcionamiento
 o	Identificación de Errores
 o	Solución de Errores, y mantenimiento de Integridad y Mantenimiento de Datos
