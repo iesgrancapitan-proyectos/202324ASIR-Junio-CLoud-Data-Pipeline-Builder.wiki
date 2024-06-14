@@ -1,3 +1,5 @@
+Conociendo los objetivos de la solución tenemos que  las fases del proyecto se pueden dividir en los siguientes Sub-Objetivos:
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -681,24 +683,6 @@ href="file:///C:\Users\Usuario\AppData\Local\Temp\msohtmlclip1\01\clip_colorsche
 	mso-font-kerning:1.0pt;
 	mso-fareast-language:ZH-CN;
 	mso-bidi-language:HI;}
-p.Textbody, li.Textbody, div.Textbody
-	{mso-style-name:"Text body";
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:7.0pt;
-	margin-left:0cm;
-	line-height:115%;
-	mso-pagination:widow-orphan;
-	mso-hyphenate:none;
-	font-size:12.0pt;
-	font-family:"Liberation Serif","serif";
-	mso-fareast-font-family:"Noto Serif CJK SC";
-	mso-bidi-font-family:"Lohit Devanagari";
-	mso-font-kerning:1.0pt;
-	mso-fareast-language:ZH-CN;
-	mso-bidi-language:HI;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
@@ -753,12 +737,6 @@ div.WordSection1
 
 <body lang=ES style='tab-interval:35.4pt'>
 <!--StartFragment-->
-
-<p class=Textbody>Conociendo los objetivos de la solución tenemos que<span
-style='mso-spacerun:yes'>  </span>las fases del proyecto se pueden dividir en
-los siguientes Sub-Objetivos:<o:p></o:p></p>
-
-<p class=Textbody><o:p>&nbsp;</o:p></p>
 
 
 Fases del Proyecto | Detalles
