@@ -72,3 +72,16 @@ Sera el grupo de personas que se encargue de monitorizar que el flujo de datos e
 
 Identificaran los Errores o posibles errores que puedan surgir con los servicios de datos, ayudando a resolverlos lo antes posible.
 El tamaño del grupo es variable dependiendo del tamaño y las sedes de la empresa.
+
+### 3. Análisis de Datos
+
+**Responsabilidades**
+* 	Análisis de la tendencia de los datos registrados
+* 	Asesorar sobre los tipos de datos en los que concentrar la atención
+
+Como ayuda adicional, un grupo de personas que se encargara de analizar la tendencia de los datos registrados, ayudando a determinar en qué clase de datos concentrar la atención y monitorear.
+
+**Cabe destacar que la última palabra en este aspecto siempre la tendrá el cliente**, pues este grupo solo se encargara de aconsejar y asesorar de la mejor manera posible.
+
+
+
