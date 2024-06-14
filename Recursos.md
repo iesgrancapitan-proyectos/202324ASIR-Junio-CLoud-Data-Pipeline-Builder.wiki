@@ -53,10 +53,10 @@ Que en este caso consta de un equipo bastante reducido debido a la automatizaci�
 -   Roles y Responsabilidades
 
 	1. Administrador e Integración de Servicios
-•	Responsabilidades:
-o	Planificación e implantación de Servicios.
-o	Coordinación del equipo.
-o	Gestión de riesgos y resolución de problemas.
+        Responsabilidades:
+*       Planificación e implantación de Servicios.
+* 	Coordinación del equipo.
+* 	Gestión de riesgos y resolución de problemas.
 Sera quien se encargue principalmente del seguimiento del proyecto y la integración de los servicios y aplicaciones necesarias, tendrá acceso de administrador y recursos requeridos para la correcta implementación del proyecto, además también ayuda a solventar los posibles problemas que puedan surgir. 
 
    2. Monitoreo de Datos y Errores
