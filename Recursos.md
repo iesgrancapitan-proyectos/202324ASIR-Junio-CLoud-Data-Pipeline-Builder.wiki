@@ -63,7 +63,7 @@ Sera quien se encargue principalmente del seguimiento del proyecto y la integrac
 2. Monitoreo de Datos y Errores
 
 **Responsabilidades**
-*       Monitorización de Funcionamiento
+*       Monitorización del Funcionamiento
 * 	Identificación de Errores
 * 	Solución de Errores, y mantenimiento de Integridad y Mantenimiento de Datos
 Sera el grupo de personas que se encargue de monitorizar que el flujo de datos está funcionando correctamente y transmitiendo datos de manera adecuada, además de verificar que se realizan copias de seguridad de la información.
